@@ -1,0 +1,17 @@
+Tech stack :
+
+1. Next js 16
+2. shandCn
+3. prisma + postgres (neon)
+4. octkkit
+5. aisdk , ingest,pinecone
+6. openrouter
+7. ngrok
+
+
+
+project init :
+
+1. install next js 
+npx create-next-app@16.2.9
+
